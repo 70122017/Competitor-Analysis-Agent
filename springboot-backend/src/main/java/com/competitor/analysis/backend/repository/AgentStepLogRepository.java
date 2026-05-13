@@ -8,4 +8,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface AgentStepLogRepository extends JpaRepository<AgentStepLog, UUID> {
 
     List<AgentStepLog> findByRunIdOrderByStartedAtAsc(UUID runId);
+
+    List<AgentStepLog> findByTaskIdOrderByStartedAtAsc(UUID taskId);
 }

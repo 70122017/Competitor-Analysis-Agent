@@ -8,4 +8,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface ReportCitationRepository extends JpaRepository<ReportCitation, UUID> {
 
     List<ReportCitation> findByReportIdOrderBySectionKeyAsc(UUID reportId);
+
+    List<ReportCitation> findByReportIdOrderByCreatedAtAsc(UUID reportId);
 }
