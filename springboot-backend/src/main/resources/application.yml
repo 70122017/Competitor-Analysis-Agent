@@ -33,6 +33,10 @@ springdoc:
 app:
   api:
     request-id-header: X-Request-Id
+  agent:
+    service-url: ${AGENT_SERVICE_URL:http://localhost:8000}
+    client-mode: ${AGENT_CLIENT_MODE:mock}
+    timeout-seconds: ${AGENT_CLIENT_TIMEOUT_SECONDS:5}
 
 logging:
   level:

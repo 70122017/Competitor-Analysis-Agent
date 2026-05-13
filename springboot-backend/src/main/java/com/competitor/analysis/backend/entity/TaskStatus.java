@@ -7,5 +7,6 @@ public enum TaskStatus {
     RUNNING,
     SUCCEEDED,
     FAILED,
+    AGENT_SERVICE_UNAVAILABLE,
     CANCELLED
 }
