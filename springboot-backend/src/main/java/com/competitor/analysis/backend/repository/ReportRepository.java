@@ -8,4 +8,6 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface ReportRepository extends JpaRepository<ReportEntity, UUID> {
 
     Optional<ReportEntity> findFirstByTaskIdAndActiveTrueOrderByVersionDesc(UUID taskId);
+
+    Optional<ReportEntity> findFirstByTaskIdAndVersion(UUID taskId, Integer version);
 }
